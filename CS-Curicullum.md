@@ -3,7 +3,6 @@
 ## 공통과정
 
 ### 목표
-
 - 웹 통신 기초
 - 클라이언트 / 서버 개념
 - HTML, CSS, JAVASCRIPT 개념 및 기초
@@ -30,20 +29,37 @@
 - HTML
     - 기본적인 HTML 태그들
     - 블록 요소와 인라인 요소
-    - 주석 달기
+    - 주석
 - CSS
     - CSS 기본용어
     - Selector 활용
     - 간단한 스타일링
+    - 주석
 
 ### 7강
+- 
 
 ### 8강
 
 
-## 기초 및 웹 개발 과정
+## 웹 개발 과정
+
+### 목표
+- 너넨 취업이 돼. 내가 알아.
+- HTTP Method
+- OOP
+- Java
+- Server programming
+- Database
+- CRUD
+- paging
+- authorization and authentication
+- REST
+- Search
+
 
 ### 1강
+
 
 ### 2강
 
@@ -93,4 +109,3 @@
 
 
 ## 안드로이드 개발 과정
-
