@@ -45,11 +45,9 @@
 ## 웹 개발 과정
 
 ### 목표
-- 너넨 취업이 돼. 내가 알아.
-- HTTP Method
-- OOP
-- Java
+- HTTP
 - Server programming
+- OOP and Java
 - Database
 - CRUD
 - paging
@@ -57,9 +55,11 @@
 - REST
 - Search
 
-
 ### 1강
-
+- Server의 역할과 Server Programming
+- Java 언어 소개
+- 필요한 프로그램 설치
+- 간단한 Java 서버 실행해보기
 
 ### 2강
 
