@@ -55,24 +55,86 @@
 - 기본적인 프로그래밍
 - 기본적인 알고리즘
 
-### 1강
-- javasciprt
+### 1강. Introduction to JavaScript
+- 변수와 타입
+- Null and Undefined
+- Useful Built-In Methods
+- Writing JavaScript in a Separate File
 
-### 2강
+### 2강. Javascript Basics: Control Flow
+- Boolean Logic
+- Logical Operators
+- Conditionals
+- Introduction to Loops
+- 3 While Loop Exercises
+- Intro to For Loops
 
-### 3강
+### 3강. Javascript Basics: Functions
+- Introduction to Functions
+- Arguments
+- The Return Keyword
+- Functions Quiz
+- Functions Problem Set
+- Functions Problem Set: SOLUTION
+- Scope Code Along
+- Scope Quiz
+- Higher Order Functions Code Along
 
-### 4강
+### 4강. Javascript Basics: Arrays
+- Introduction to Arrays
+- Arrays Methods
+- Array Quiz
+- Todo List Code Along Part 1
+- Array Iteration 
+- Quick Array Iteration Challenge
+- Todo List Code Along Part 2
+- Array Problem Set
+- Array Problem Set: SOLUTION
+- OPTIONAL: Building Our Own ForEach
 
-### 5강
+### 5강 Javascript Basics: Objects
+- Introduction to Objects
+- Comparing Objects and Arrays
+- Nested Objects and Arrays
+- Objects Quiz
+- Movie Database Exercise
+- Adding Methods to Objects
+- The Keyword This
 
-### 6강
+### 6강 DOM Manipulation
+- Introduction to the DOM
+- Defining the DOM
+- Select and Manipulate
+- Important Selector Methods
+- Selector Exercise
+- Manipulating Style
+- Manipulating Text and Content
+- Manipulating Attributes
+- Playing With Google Code Along
 
-### 7강
+### 7강 Advanced DOM Manipulation
+- Introduction to Events
+- Color Toggle Exercise
+- Score Keeper Project Part 1
+- Score Keeper Project Part 2
+- Other Types of Events: Todo List
+- Counting Events Exercise
 
-### 8강
+### 8강 Intro to jQuery
+- What is jQuery?
+- Why Use jQuery?
+- Including jQuery
+- Selecting with jQuery
+- Selector Exercise
+- Text and HTML
+- Attr and Val
+- Manipulating Classes
 
-### 9강
+### 9강 Advanced jQuery
+- jQuery Events: Click
+- jQuery Events: Keypress
+- jQuery Events: On
+- jQuery Effects
 
 ### 10강
 
