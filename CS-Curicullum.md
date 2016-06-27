@@ -55,54 +55,42 @@
 - 기본적인 프로그래밍
 - 기본적인 알고리즘
 
-### 1강. Introduction to JavaScript
+### 1강. Javascript 살펴보기
 - 변수와 타입
-- Null and Undefined
-- Useful Built-In Methods
-- Writing JavaScript in a Separate File
+- Null, Undefined
+- 유용한 내장함수들 써보기
+- 위에서 아래로 실행된다
 
-### 2강. Javascript Basics: Control Flow
-- Boolean Logic
-- Logical Operators
-- Conditionals
-- Introduction to Loops
-- 3 While Loop Exercises
-- Intro to For Loops
+### 2강. Javascript 기초: 조건문과 반복문
+- 참과 거짓
+- 논리 연산자들
+- 조건문이란
+- if, else if, else
+- 반복문이란
+- for, while
 
-### 3강. Javascript Basics: Functions
-- Introduction to Functions
-- Arguments
-- The Return Keyword
-- Functions Quiz
-- Functions Problem Set
-- Functions Problem Set: SOLUTION
-- Scope Code Along
-- Scope Quiz
-- Higher Order Functions Code Along
+### 3강. Javascript 기초: 함수
+- 함수란
+- 함수의 인자
+- 함수의 반환값
+- 스코프
 
-### 4강. Javascript Basics: Arrays
-- Introduction to Arrays
-- Arrays Methods
-- Array Quiz
-- Todo List Code Along Part 1
-- Array Iteration 
-- Quick Array Iteration Challenge
-- Todo List Code Along Part 2
-- Array Problem Set
-- Array Problem Set: SOLUTION
-- OPTIONAL: Building Our Own ForEach
+### 4강. Javascript 기초: 배열
+- 배열이란
+- 배열 만들기
+- 배열의 인덱스
+- 배열과 반복문
+- 유용한 배열 메서드들
 
-### 5강 Javascript Basics: Objects
-- Introduction to Objects
-- Comparing Objects and Arrays
-- Nested Objects and Arrays
-- Objects Quiz
-- Movie Database Exercise
-- Adding Methods to Objects
-- The Keyword This
+### 5강. Javascript 기초: 객체(Objects)
+- 객체란
+- 객체와 배열의 차이점
+- 객체와 배열의 중첩
+- this의 의미
+- 객체와 메서드
 
-### 6강 DOM Manipulation
-- Introduction to the DOM
+### 6강. DOM 다루기
+- DOM이란
 - Defining the DOM
 - Select and Manipulate
 - Important Selector Methods
@@ -112,15 +100,7 @@
 - Manipulating Attributes
 - Playing With Google Code Along
 
-### 7강 Advanced DOM Manipulation
-- Introduction to Events
-- Color Toggle Exercise
-- Score Keeper Project Part 1
-- Score Keeper Project Part 2
-- Other Types of Events: Todo List
-- Counting Events Exercise
-
-### 8강 Intro to jQuery
+### 7강. jQuery 사용하기
 - What is jQuery?
 - Why Use jQuery?
 - Including jQuery
@@ -129,30 +109,61 @@
 - Text and HTML
 - Attr and Val
 - Manipulating Classes
-
-### 9강 Advanced jQuery
 - jQuery Events: Click
 - jQuery Events: Keypress
 - jQuery Events: On
 - jQuery Effects
 
-### 10강
+### 10강. 서버 없는 샘플 서비스 만들기
+- API 개념
+- REST 개념
+- 서버와 통신할 것을 대비하여 함수단위로 개발
 
-### 11강
+### 11강. Server Side Programming
+- Client / Server 개념
+- Server Side Programming의 필요성
+- AWS 가입 및 EC2 인스턴스 생성
+- EC2 접속하기
+- Nodejs 와 Javascript
+- NPM이란
 
-### 12강
+### 12강. Modules, Exports, and Require
+- Module 개념
+- Module Exports
+- Module Require
 
-### 13강
+### 13강. Express: Server Side Framework
+- 프레임워크(Framework)란
+- Express 소개
+- Routing
+- Middleware
+- Template
 
-### 14강
+### 14강. Express 활용하기
+- GET, POST를 통한 데이터 전송
+- 정적 파일 다루기
 
-### 15강
+### 15강. Database를 통한 데이터 저장
+- Database 소개
+- RDBMS와 NoSQL DB
+- AWS 에서 Mysql RDB 생성
+- 데이터베이스를 연동하여 데이터를 영구적으로 저장하기
 
-### 16강
+### 16강. SQL 살펴보기
+- DDL (CREATE, ALTER, DROP)
+- DML (INSERT, UPDATE, SELECT, DELETE)
+- 기타 SQL 구문들
+- Nodejs에서 SQL 사용하기
 
-### 17강
+### 17강. RESTful 서비스 만들기
+- 10강에서 만들었던 서비스 업그레이드
+- REST API 개발
+- Ajax
 
-### 18강
+### 18강. Authentication
+- 쿠키와 세션
+- Express 에서 쿠키와 세션 다루기
+- 회원가입, 로그인 구현
 
 ### 19강
 
