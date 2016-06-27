@@ -3,63 +3,60 @@
 ## 공통과정
 
 ### 목표
-- 웹 통신 기초
-- 클라이언트 / 서버 개념
-- HTML, CSS, JAVASCRIPT 개념 및 기초
-- 간단하지만 완성된 어플리케이션 자신의 서버에 배포
+- 디자인 이해
+- HTML, CSS, Javascript 이해
+- 간단하지만 완성된 웹 서비스 만들고 배포하기
 
 ### 1강
+- 디자인
 
 ### 2강
+- 디자인
 
 ### 3강
+- 디자인
 
-### 4강
+### 4강. 웹 개발 시작하기
 - 웹의 역사
 - 웹 서비스 개발 과정(관례)
 - Client / Server 개념
 - 필요한 프로그램 설치
+- __깃허브__에 코드 올리고 공유
+- __헤로쿠__에 Hello World 웹 서비스 배포 (혹은 3강에서 만든 페이지 배포)
 
-### 5강
-- 깃허브
-- 헤로쿠
-- Hello World 웹 서비스 배포
+### 5강. 웹 페이지를 구성하는 **_HTML_**
+- HTML 소개
+- 텍스트, 링크, 이미지 등 기본적인 HTML 태그들
+- 블록 요소와 인라인 요소
+- 스타일링 맛보기
+- 주석 달기
 
-### 6강
-- HTML
-    - 기본적인 HTML 태그들
-    - 블록 요소와 인라인 요소
-    - 주석
-- CSS
-    - CSS 기본용어
-    - Selector 활용
-    - 간단한 스타일링
-    - 주석
+### 6강. 웹 페이지를 꾸며주는 **_CSS_**
+- CSS 소개
+- CSS 기본용어
+- Selector 활용
+- 간단한 스타일링
+- 주석 달기
 
-### 7강
-- 
+### 7강. 웹 페이지를 동적으로 만들어주는 **_Javascript_**
+- Javascript 소개
+- Javascript 기본 문법
+- 간단한 내장함수 다뤄보기
+- 주석 달기
 
-### 8강
+### 8강. 샘플 프로젝트 활용하여 완성된 서비스 만들고 배포하기
 
 
 ## 웹 개발 과정
 
 ### 목표
-- HTTP
-- Server programming
-- OOP and Java
-- Database
-- CRUD
-- paging
-- authorization and authentication
-- REST
-- Search
+- 프런트엔드 개발자
+- Javascript
+- 기본적인 프로그래밍
+- 기본적인 알고리즘
 
 ### 1강
-- Server의 역할과 Server Programming
-- Java 언어 소개
-- 필요한 프로그램 설치
-- 간단한 Java 서버 실행해보기
+- javasciprt
 
 ### 2강
 
