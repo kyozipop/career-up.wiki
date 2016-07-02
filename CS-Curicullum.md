@@ -89,42 +89,41 @@
 ### 6강. DOM 다루기
 - DOM이란
 - Defining the DOM
-- Select and Manipulate
-- Important Selector Methods
-- Selector Exercise
-- Manipulating Style
-- Manipulating Text and Content
-- Manipulating Attributes
-- Playing With Google Code Along
+- DOM Selector
+- 중요한 Selector 메소드들
+- 스타일 다루기
+- 텍스트와 컨텐츠 다루기
+- 속성(Attributes) 다루기
 
 ### 7강. jQuery 사용하기
-- What is jQuery?
-- Why Use jQuery?
-- Including jQuery
-- Selecting with jQuery
-- Selector Exercise
-- Text and HTML
-- Attr and Val
-- Manipulating Classes
+- jQuery란
+- jQuery를 쓰는 이유
+- jQuery 임포트
+- jQuery 사용하여 셀렉트하기
+- Text와 HTML
+- Attr와 Val
+- Class 다루기
 - jQuery Events: Click
 - jQuery Events: Keypress
 - jQuery Events: On
 - jQuery Effects
 
 ### 10강. 서버 없는 샘플 서비스 만들기
+- JSON 개념
 - API 개념
 - REST 개념
-- 서버와 통신할 것을 대비하여 함수단위로 개발
+- 샘플 서비스 만들기 (서버와 통신할 것을 대비하여 함수단위로 개발)
 
 ### 11강. Server Side Programming
 - Client / Server 개념
 - Server Side Programming의 필요성
 - AWS 가입 및 EC2 인스턴스 생성
 - EC2 접속하기
+- 기본적인 리눅스 커맨드라인 배우기
+
+### 12강. Nodejs
 - Nodejs 와 Javascript
 - NPM이란
-
-### 12강. Modules, Exports, and Require
 - Module 개념
 - Module Exports
 - Module Require
@@ -143,7 +142,8 @@
 ### 15강. Database를 통한 데이터 저장
 - Database 소개
 - RDBMS와 NoSQL DB
-- AWS 에서 Mysql RDB 생성
+- E2C 인스턴스에 Mysql설치하고 사용하기
+- AWS RDS 사용하기
 - 데이터베이스를 연동하여 데이터를 영구적으로 저장하기
 
 ### 16강. SQL 살펴보기
