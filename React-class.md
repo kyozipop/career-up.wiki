@@ -28,17 +28,17 @@ ES6, Webpack, Babel, React, Redux 등의 프론트엔드 개발 기술을 활용
 특히, 배우게 되는 기술 목록은 아래와 같습니다.
 
 1. React
-2. Flux 와 Redux
-3. 크롬 개발자 도구
-4. React 와 Redux 개발자 도구
-5. Moment
-6. Axios
-7. ExpectJS
-8. Mocha
-9. Karma
-10. Webpack
-11. Git
-12. Heroku
+2. 크롬 개발자 도구
+3. React 와 React 개발자 도구
+4. Webpack
+5. Babel
+6. Moment
+7. Axios
+8. ExpectJS
+9. Mocha
+10. Karma
+11. Flux 와 Redux
+12. Git
 
 이 외에도 많습니다!
 
